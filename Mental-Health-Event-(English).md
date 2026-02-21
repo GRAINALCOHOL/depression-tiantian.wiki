@@ -6,7 +6,7 @@
 
 Instance: `MentalHealthEvent.ENTER_MANIC_PHASE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player entering manic phase
+Parameters: `player` - The player entering manic phase
 
 Cancelable: No
 
@@ -16,7 +16,7 @@ Description: Triggered when entering manic phase (when having bipolar disorder)
 
 Instance: `MentalHealthEvent.EXIT_MANIC_PHASE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player exiting manic phase
+Parameters: `player` - The player exiting manic phase
 
 Cancelable: No
 
