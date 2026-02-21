@@ -6,7 +6,7 @@
 
 实例：`MentalHealthEvent.ENTER_MANIC_PHASE_EVENT`
 
-形参：`ServerPlayerEntity` 进入躁狂相的玩家
+形参：`player` 进入躁狂相的玩家
 
 取消：不支持
 
@@ -16,7 +16,7 @@
 
 实例：`MentalHealthEvent.EXIT_MANIC_PHASE_EVENT`
 
-形参：`ServerPlayerEntity` 退出躁狂相的玩家
+形参：`player` 退出躁狂相的玩家
 
 取消：不支持
 
