@@ -6,6 +6,13 @@
 
 如果你想要了解depression模组，可以查看我的这篇玩家攻略：[MC百科页面](https://www.mcmod.cn/post/6000.html)
 
+## 关键信息
+
+截止本页面编辑日期，Depression-Tiantian仅支持：
+- Mod Loader：Fabric
+- Minecraft：1.20.1
+- Depression：0.2.2+1.20.1及以上
+
 ## 开发者配置
 
 当你想要使用本模组进行开发时，这部分内容会帮助你配置依赖，具体指南请看：
