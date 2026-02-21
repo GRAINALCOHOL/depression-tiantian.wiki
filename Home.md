@@ -6,6 +6,13 @@ This wiki documents almost everything about Depression-Tiantian (hereinafter ref
 
 If you want to learn about the depression mod, you can check out my player guide here: [MCMOD page](https://www.mcmod.cn/post/6000.html)
 
+## Key Information
+
+As of this page's editing date, Depression-Tiantian only supports:
+- Mod Loader: Fabric
+- Minecraft: 1.20.1
+- Depression: 0.2.2+1.20.1 or higher
+
 ## Developer Setup
 
 This section will help you configure dependencies when developing with the Mod. For detailed guide, please see:
