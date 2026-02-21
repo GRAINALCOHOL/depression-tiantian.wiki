@@ -6,7 +6,7 @@
 
 实例：`EmotionEvent.ENTER_COMBAT_STATE_EVENT`
 
-形参：`ServerPlayerEntity` 进入战斗状态的玩家
+形参：`player` 进入战斗状态的玩家
 
 取消：不支持
 
@@ -16,7 +16,7 @@
 
 实例：`EmotionEvent.EXIT_COMBAT_STATE_EVENT`
 
-形参：`ServerPlayerEntity` 退出战斗状态的玩家
+形参：`player` 退出战斗状态的玩家
 
 取消：不支持
 
@@ -26,7 +26,7 @@
 
 实例：`EmotionEvent.ENTER_ZEN_STATE_EVENT`
 
-形参：`ServerPlayerEntity` 进入禅定状态的玩家
+形参：`player` 进入禅定状态的玩家
 
 取消：不支持
 
@@ -36,7 +36,7 @@
 
 实例：`EmotionEvent.EXIT_ZEN_STATE_EVENT`
 
-形参：`ServerPlayerEntity` 退出禅定状态的玩家
+形参：`player` 退出禅定状态的玩家
 
 取消：不支持
 
@@ -47,8 +47,8 @@
 实例：`EmotionEvent.ZEN_STATE_ADDITION_EVENT`
 
 形参：
-- `ServerBossBar` 添加的BossBar
-- `ServerPlayerEntity` 被添加BossBar通知的玩家
+- `bossBar` 添加的BossBar
+- `player` 被添加BossBar通知的玩家
 
 取消：支持
 
@@ -59,8 +59,8 @@
 实例：`EmotionEvent.ZEN_STATE_REMOVAL_EVENT`
 
 形参：
-- `ServerBossBar` 移除的BossBar
-- `ServerPlayerEntity` 被移除BossBar通知的玩家
+- `bossBar` 移除的BossBar
+- `player` 被移除BossBar通知的玩家
 
 取消：支持
 
