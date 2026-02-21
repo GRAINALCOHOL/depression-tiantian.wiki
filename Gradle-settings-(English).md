@@ -38,4 +38,4 @@ architectury_api_version=9.2.14
 depression_version=0.2.2+1.20.1
 ```
 
-After configuration, refresh and run the `rebuild` command.
+After configuration, run the `rebuild` command.
