@@ -14,6 +14,10 @@ Language: | [English](url) | [简体中文](url) |
 
 ## API
 
+### Wrapper Classes
+
+--WIP--
+
 ### Events
 
 The Mod's event system is built on Architectury API. For detailed usage guide, please see:
@@ -25,6 +29,10 @@ Language: | [English](url) | [简体中文](url) |
 The Mod's helper classes simplify the use of Depression API. For detailed usage guide, please see:
 
 Language: | [English](url) | [简体中文](url) |
+
+### Mock Classes
+
+--WIP--
 
 ## Configuration
 
@@ -44,16 +52,12 @@ Language: | [English](url) | [简体中文](url) |
 
 --WIP--
 
-## Vanilla Classes
-
---WIP--
-
-## Miscellaneous
+## Misc
 
 ### Status Effects
 
 --WIP--
 
-### Statistics
+### Stats
 
 --WIP--
