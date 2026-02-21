@@ -6,7 +6,7 @@
 
 Instance: `EmotionEvent.ENTER_COMBAT_STATE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player entering combat state
+Parameters: `player` - The player entering combat state
 
 Cancelable: No
 
@@ -16,7 +16,7 @@ Description: Triggered when a player enters combat state
 
 Instance: `EmotionEvent.EXIT_COMBAT_STATE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player exiting combat state
+Parameters: `player` - The player exiting combat state
 
 Cancelable: No
 
@@ -26,7 +26,7 @@ Description: Triggered when a player exits combat state
 
 Instance: `EmotionEvent.ENTER_ZEN_STATE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player entering zen state
+Parameters: `player` - The player entering zen state
 
 Cancelable: No
 
@@ -36,7 +36,7 @@ Description: Triggered when a player enters zen state
 
 Instance: `EmotionEvent.EXIT_ZEN_STATE_EVENT`
 
-Parameters: `ServerPlayerEntity` - The player exiting zen state
+Parameters: `player` - The player exiting zen state
 
 Cancelable: No
 
@@ -47,8 +47,8 @@ Description: Triggered when a player exits zen mode
 Instance: `EmotionEvent.ZEN_STATE_ADDITION_EVENT`
 
 Parameters:
-- `ServerBossBar` - The added BossBar
-- `ServerPlayerEntity` - The player being notified of the BossBar addition
+- `bossBar` - The added BossBar
+- `player` - The player being notified of the BossBar addition
 
 Cancelable: Yes
 
@@ -59,8 +59,8 @@ Description: Triggered when a player enters a BossBar notification range
 Instance: `EmotionEvent.ZEN_STATE_REMOVAL_EVENT`
 
 Parameters:
-- `ServerBossBar` - The removed BossBar
-- `ServerPlayerEntity` - The player being removed from BossBar notification
+- `bossBar` - The removed BossBar
+- `player` - The player being removed from BossBar notification
 
 Cancelable: Yes
 
