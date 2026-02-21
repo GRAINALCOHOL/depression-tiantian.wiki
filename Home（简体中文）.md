@@ -1,6 +1,6 @@
-# 这里是 Depression-Tiantian Wiki 页面
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki) | > 简体中文 < |
 
-### 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki) | > 简体中文 < |
+欢迎来到Depression-Tiantian的Wiki页面！
 
 这里记录了Depression-Tiantian（以下简称”本模组“）的几乎所有内容！
 
@@ -22,7 +22,7 @@
 
 本模组事件系统基于Architectury API开发，具体使用指南请看：
 
-语言：| [English](url) | [简体中文](url) |
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-Syetem-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-System%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ### 帮助类
 
