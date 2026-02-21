@@ -1,13 +1,13 @@
 # Language: | > English < | [简体中文](url) |
 
-## Mental Health Changed Event
+## Mental Illness Status Changed Event
 
-Instance: `MentalIllnessEvent.MENTAL_HEALTH_CHANGED_EVENT`
+Instance: `MentalIllnessEvent.MENTAL_ILLNESS_STATUS_CHANGED_EVENT`
 
 Parameters:
 - `player` - The player
-- `lastTickStatus` - The mental health status from the previous tick
-- `currentStatus` - The current mental health status
+- `lastTickStatus` - The mental illness status from the previous tick
+- `currentStatus` - The current mental illness status
 
 Cancelable: No
 
