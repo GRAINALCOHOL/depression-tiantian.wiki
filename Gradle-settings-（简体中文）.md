@@ -18,6 +18,9 @@ maven { url "https://maven.architectury.dev/" }
 
 ``` groovy
 
+// Architectury API
+modImplementation "dev.architectury:architectury-fabric:${project.architectury_api_version}"
+
 // Depression 及其所需依赖
 modImplementation "maven.modrinth:depression:${project.depression_version}"
 modImplementation "com.electronwill.night-config:core:3.6.0"
@@ -25,6 +28,16 @@ modImplementation "com.electronwill.night-config:toml:3.6.0"
 
 // Depression-Tiantian
 // --WIP--
+
+```
+
+注意：本模组要求Depression版本需大于等于0.2.2+1.20.1
+在`gradle.properties`中填入对于依赖版本，例如：
+
+``` groovy
+
+architectury_api_version=9.2.14
+depression_version=0.2.2+1.20.1
 
 ```
 
