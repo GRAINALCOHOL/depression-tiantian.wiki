@@ -1,6 +1,4 @@
-# Emotion Related Events
-
-### Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-Content%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
+# Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-Content%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## Enter Combat State Event
 
