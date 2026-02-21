@@ -1,6 +1,4 @@
-# 配置你的Gradle以使用本模组
-
-### 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings-(English)) | > 简体中文 < |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings-(English)) | > 简体中文 < |
 
 想要使用Depression-Tiantian进行开发，你需要在`build.gradle`中进行以下配置。
 
