@@ -1,5 +1,7 @@
 # Configuring Your Gradle to Use This Mod
 
+| > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings-%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
+
 To develop with Depression-Tiantian, you need to configure your `build.gradle` as follows.
 
 In the `repositories` block:
