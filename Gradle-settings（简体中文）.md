@@ -32,6 +32,7 @@ modImplementation "com.electronwill.night-config:toml:3.6.0"
 ```
 
 注意：本模组要求Depression版本需大于等于0.2.2+1.20.1
+
 在`gradle.properties`中填入对于依赖版本，例如：
 
 ``` groovy
@@ -41,4 +42,4 @@ depression_version=0.2.2+1.20.1
 
 ```
 
-配置好后刷新运行`rebuild`命令即可。
+配置好后运行`rebuild`命令即可。
