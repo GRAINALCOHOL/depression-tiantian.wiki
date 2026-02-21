@@ -1,6 +1,4 @@
-# Mental Illness Related Events
-
-### Language: | > English < | [简体中文](url) |
+# Language: | > English < | [简体中文](url) |
 
 ## Mental Health Changed Event
 
@@ -13,4 +11,4 @@ Parameters:
 
 Cancelable: No
 
-Description: Triggered when a player's mental health status changes
+Description: Triggered when a player's mental illness status changes
