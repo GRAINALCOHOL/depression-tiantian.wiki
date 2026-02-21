@@ -10,7 +10,7 @@ If you want to learn about the depression mod, you can check out my player guide
 
 This section will help you configure dependencies when developing with the Mod. For detailed guide, please see:
 
-Language: | [English](url) | [简体中文](url) |
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## API
 
@@ -22,7 +22,7 @@ Language: | [English](url) | [简体中文](url) |
 
 The Mod's event system is built on Architectury API. For detailed usage guide, please see:
 
-Language: | [English](url) | [简体中文](url) |
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-Syetem-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-System%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ### Helpers
 
