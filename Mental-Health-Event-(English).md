@@ -1,6 +1,4 @@
-# Mental Health Related Events
-
-### Language: | > English < | [简体中文](url) |
+# Language: | > English < | [简体中文](url) |
 
 ## Enter Manic Phase Event
 
