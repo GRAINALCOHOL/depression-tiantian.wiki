@@ -1,4 +1,4 @@
-# 语言：| [English](url) | > 简体中文 < |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Event-Syetem-(English)) | > 简体中文 < |
 
 ## 如何使用？
 
