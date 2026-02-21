@@ -1,6 +1,6 @@
-# Depression-Tiantian Wiki
+# Language: | > English < | [简体中文](url) |
 
-| > English < | [简体中文](url) |
+Welcome Depression-Tiantian Wiki!
 
 This wiki documents almost everything about Depression-Tiantian (hereinafter referred to as "the Mod")!
 
