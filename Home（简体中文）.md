@@ -1,6 +1,6 @@
 # 这里是 Depression-Tiantian Wiki 页面
 
-| [English](url) | > 简体中文 < |
+### 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki) | > 简体中文 < |
 
 这里记录了Depression-Tiantian（以下简称”本模组“）的几乎所有内容！
 
@@ -10,7 +10,7 @@
 
 当你想要使用本模组进行开发时，这部分内容会帮助你配置依赖，具体指南请看：
 
-语言：| [English](url) | [简体中文](url) |
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Gradle-settings%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## API
 
