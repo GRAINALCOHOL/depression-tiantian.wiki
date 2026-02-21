@@ -28,6 +28,6 @@ PTSDEvent.PTSD_TRIGGERED_EVENT.register((player, onsetLevel， distance) -> {
 - 精神疾病状态事件
   - 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Illness-Event-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Illness-Event%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 - PTSD事件
-  - 语言：| [English](urlhttps://github.com/GRAINALCOHOL/depression-tiantian/wiki/PTSD-Event-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/PTSD-Event%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
+  - 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/PTSD-Event-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/PTSD-Event%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 - 躯体化症状事件
   - 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Symptom-Event-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Symptom-Event%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
