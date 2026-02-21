@@ -1,6 +1,6 @@
 # Depression-Tiantian Wiki
 
-| > English < | [Simplified Chinese](url) |
+| > English < | [简体中文](url) |
 
 This wiki documents almost everything about Depression-Tiantian (hereinafter referred to as "the Mod")!
 
@@ -10,7 +10,7 @@ If you want to learn about the depression mod, you can check out my player guide
 
 This section will help you configure dependencies when developing with the Mod. For detailed guide, please see:
 
-Language: | [English](url) | [Simplified Chinese](url) |
+Language: | [English](url) | [简体中文](url) |
 
 ## API
 
@@ -18,13 +18,13 @@ Language: | [English](url) | [Simplified Chinese](url) |
 
 The Mod's event system is built on Architectury API. For detailed usage guide, please see:
 
-Language: | [English](url) | [Simplified Chinese](url) |
+Language: | [English](url) | [简体中文](url) |
 
 ### Helpers
 
 The Mod's helper classes simplify the use of Depression API. For detailed usage guide, please see:
 
-Language: | [English](url) | [Simplified Chinese](url) |
+Language: | [English](url) | [简体中文](url) |
 
 ## Configuration
 
