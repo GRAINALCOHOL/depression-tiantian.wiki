@@ -1,0 +1,59 @@
+# 这里是 Depression-Tiantian Wiki 页面
+
+| [English](url) | > 简体中文 < |
+
+这里记录了Depression-Tiantian（以下简称”本模组“）的几乎所有内容！
+
+如果你想要了解depression模组，可以查看我的这篇玩家攻略：[MC百科页面](https://www.mcmod.cn/post/6000.html)
+
+## 开发者配置
+
+当你想要使用本模组进行开发时，这部分内容会帮助你配置依赖，具体指南请看：
+
+语言：| [English](url) | [简体中文](url) |
+
+## API
+
+### 事件
+
+本模组事件系统基于Architectury API开发，具体使用指南请看：
+
+语言：| [English](url) | [简体中文](url) |
+
+### 帮助类
+
+本模组的帮助类可以帮你简化Depression API的使用，具体使用指南请看：
+
+语言：| [English](url) | [简体中文](url) |
+
+## 配置文件
+
+### 客户端配置
+
+--WIP--
+
+### 服务端配置
+
+--WIP--
+
+## 日记增强
+
+--WIP--
+
+## 注册表
+
+--WIP--
+
+## 虚拟类
+
+--WIP--
+
+## 其它
+
+### 状态效果
+
+--WIP--
+
+### 统计
+
+--WIP--
