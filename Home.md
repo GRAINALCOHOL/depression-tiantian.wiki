@@ -23,7 +23,9 @@ Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/G
 
 ### Wrapper Classes
 
---WIP--
+Wrapper classes are designed to simplify the usage of the Depression API. For specific usage instructions, please see:
+
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ### Events
 
@@ -37,19 +39,23 @@ The Mod's helper classes simplify the use of Depression API. For detailed usage 
 
 Language: | [English](url) | [简体中文](url) |
 
-### Mock Classes
-
---WIP--
-
 ## Configuration
 
-### Client Config
+### Client Configuration
 
---WIP--
+The client configuration is located in the `game directory/config/dtt/client.json` file
 
-### Server Config
+For detailed analysis of each field's functionality, please see:
 
---WIP--
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Client-Config-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Client-Config%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
+
+### Server Configuration
+
+The server configuration is located in the `game directory/config/dtt/server.json` file
+
+For detailed analysis of each field's functionality, please see:
+
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Server-Config-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Server-Config%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## Diary Enhancement
 
