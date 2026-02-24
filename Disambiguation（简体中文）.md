@@ -1,4 +1,4 @@
-# 语言：| [English](url) | [简体中文](url) |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Disambiguation-(English)) | > 简体中文 < |
 
 此页面用于本模组概念消歧义。
 
