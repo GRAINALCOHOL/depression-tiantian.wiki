@@ -2,9 +2,9 @@
 
 欢迎来到Depression-Tiantian的Wiki页面！
 
-这里记录了Depression-Tiantian（以下简称”本模组“）的几乎所有内容！
+这里记录了Depression-Tiantian（以下简称“本模组”）的几乎所有内容！
 
-如果你想要了解depression模组，可以查看我的这篇玩家攻略：[MC百科页面](https://www.mcmod.cn/post/6000.html)
+如果你想要了解Depression模组，可以查看我的这篇玩家攻略：[MC百科页面](https://www.mcmod.cn/post/6000.html)
 
 ## 关键信息
 
@@ -23,7 +23,9 @@
 
 ### 包装类
 
---WIP--
+包装类设计用于简化Depression API的使用，具体使用使用指南请看：
+
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ### 事件
 
@@ -37,19 +39,23 @@
 
 语言：| [English](url) | [简体中文](url) |
 
-### 虚拟类
-
---WIP--
-
 ## 配置文件
 
 ### 客户端配置
 
---WIP--
+客户端配置位于`游戏目录/config/dtt/client.json`文件中
+
+具体各字段的功能解析请看：
+
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Client-Config-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Client-Config%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ### 服务端配置
 
---WIP--
+服务端配置位于`游戏目录/config/dtt/server.json`文件中
+
+具体各字段的功能解析请看：
+
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Server-Config-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Server-Config%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## 日记增强
 
