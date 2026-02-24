@@ -1,4 +1,4 @@
-# Language: | > English < | [简体中文](url) |
+# Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 ## What are Wrapper Classes?
 
@@ -11,7 +11,7 @@ Wrapper classes include the following enums:
 
 For the difference between MentalHealthStatus and MentalIllnessStatus, please refer to this page:
 
-Language: | [English](url) | [简体中文](url) |
+Language: | [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Disambiguation-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Disambiguation%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 Wrapper classes are designed to simplify the usage of the Depression API, allowing users to avoid dealing with magic values.
 
