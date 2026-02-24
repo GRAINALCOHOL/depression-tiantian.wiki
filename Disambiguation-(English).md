@@ -30,10 +30,10 @@ MentalIllnessStatus uses medical diagnosis as its classification standard, focus
 ### Field Descriptions
 
 - `HEALTHY` - Healthy
-- `MILD_DEPRESSION` - Mild depressive disorder
-- `MODERATE_DEPRESSION` - Moderate depressive disorder
+- `MILD_DEPRESSION` - Mild depression
+- `MODERATE_DEPRESSION` - Moderate depression
 - `MAJOR_DEPRESSIVE_DISORDER` - Major depressive disorder
-- `BIPOLAR_DISORDER` - Bipolar disorder (indistinguishable)
+- `BIPOLAR_DISORDER` - Bipolar disorder (Unable to distinguish between depressive and manic phases)
 - `NONE` - None (returned when program encounters issues)
 
 ### Recommended Usage
