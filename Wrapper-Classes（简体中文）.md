@@ -1,4 +1,4 @@
-# 语言：| [English](url) | > 简体中文 < |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Wrapper-Classes-(English)) | > 简体中文 < |
 
 ## 什么是包装类？
 
@@ -11,7 +11,7 @@
 
 关于MentalHealthStatus和MentalIllnessStatus的区别，请参考该页面：
 
-语言：| [English](url) | [简体中文](url) |
+语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Disambiguation-(English)) | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Disambiguation%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 包装类是用于简化Depression API的使用难度的，可以让使用者不关心那些魔法值。
 
