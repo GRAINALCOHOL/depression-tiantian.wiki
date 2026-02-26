@@ -1,10 +1,8 @@
 # Language: | > English < | [简体中文](url) |
 
-## MentalIllnessStatus
-
 MentalIllnessStatus is used to interpret the player's illness status
 
-### Field Descriptions
+## Field Descriptions
 
 - `HEALTHY` - Healthy
 - `MILD_DEPRESSION` - Mild depressive disorder
@@ -13,7 +11,7 @@ MentalIllnessStatus is used to interpret the player's illness status
 - `BIPOLAR_DISORDER` - Bipolar disorder (Unable to distinguish between depressive and manic phases)
 - `NONE` - None (returned when program encounters issues)
 
-### Recommended Usage
+## Recommended Usage
 
 ``` java
 MentalIllnessStatus mentalIllnessStatus = MentalIllnessStatus.from(player);
@@ -24,7 +22,7 @@ MentalStatus mentalStatus = Registry.mentalStatus.get(player.getUuid());
 MentalIllnessStatus mentalIllnessStatus = MentalIllnessStatus.from(mentalStatus.getMentalHealthId());
 ```
 
-### Utility Methods
+## Utility Methods
 
 - `getSeverity()` - Gets the severity level
 - `isHealthierThan(MentalIllnessStatus)` - Determines if another illness is healthier than this one
