@@ -1,4 +1,4 @@
-# 语言：| [English](url) | > 简体中文 < |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Health-Status-(English)) | > 简体中文 < |
 
 MentalHealthStatus用于解释玩家的精神健康状态
 
@@ -20,10 +20,10 @@ MentalHealthStatus mentalHealthStatus = MentalHealthStatus.from(player);
 ## 实用方法
 
 - `getSeverity()`，获取严重程度
-- `isHealthierThan(MentalHealthStatus)`，判断另外一个状态是否比这个更健康
-- `isSickerThan(MentalHealthStatus)`，判断另外一个状态是否比这个更严重
-- `isMania()`，判断玩家是否处于躁狂相
-- `isDepressed()`，判断玩家是否处于抑郁状态
-- `isHealthy()`，判断玩家是否健康
-- `isSick()`，判断玩家是否不健康
-- `isSeverelyIll()`，判断玩家当前的状态是否严重
+- `isHealthierThan(MentalHealthStatus)`，判断这个是否比另外一个更健康
+- `isSickerThan(MentalHealthStatus)`，判断这个是否比另外一个更严重
+- `isMania()`，判断是否处于躁狂相
+- `isDepressed()`，判断是否处于抑郁状态
+- `isHealthy()`，判断是否健康
+- `isSick()`，判断是否不健康
+- `isSeverelyIll()`，判断是否是重病
