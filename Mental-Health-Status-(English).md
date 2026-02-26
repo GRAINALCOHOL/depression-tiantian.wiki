@@ -1,10 +1,8 @@
 # Language: | > English < | [简体中文](url) |
 
-## MentalHealthStatus
-
 MentalHealthStatus is used to interpret the player's mental health state
 
-### Field Descriptions
+## Field Descriptions
 
 - `HEALTHY` - Healthy
 - `MILD_DEPRESSION` - Mild depression
@@ -13,13 +11,13 @@ MentalHealthStatus is used to interpret the player's mental health state
 - `MANIC_PHASE` - Manic phase
 - `NONE` - None (returned when program encounters issues)
 
-### Recommended Usage
+## Recommended Usage
 
 ``` java
 MentalHealthStatus mentalHealthStatus = MentalHealthStatus.from(player);
 ```
 
-### Utility Methods
+## Utility Methods
 
 - `getSeverity()` - Gets the severity level
 - `isHealthierThan(MentalHealthStatus)` - Determines if another state is healthier than this one
