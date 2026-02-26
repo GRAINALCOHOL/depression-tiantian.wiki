@@ -1,4 +1,4 @@
-# Language: | > English < | [简体中文](url) |
+# Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Health-Status%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 MentalHealthStatus is used to interpret the player's mental health state
 
@@ -20,10 +20,10 @@ MentalHealthStatus mentalHealthStatus = MentalHealthStatus.from(player);
 ## Utility Methods
 
 - `getSeverity()` - Gets the severity level
-- `isHealthierThan(MentalHealthStatus)` - Determines if another state is healthier than this one
-- `isSickerThan(MentalHealthStatus)` - Determines if another state is more severe than this one
+- `isHealthierThan(MentalHealthStatus)` - Determines if this is healthier than another one
+- `isSickerThan(MentalHealthStatus)` - Determines if this is more severe than another one
 - `isMania()` - Determines if the player is in manic phase
-- `isDepressed()` - Determines if the player is in a depressed state
-- `isHealthy()` - Determines if the player is healthy
-- `isSick()` - Determines if the player is unhealthy
-- `isSeverelyIll()` - Determines if the player's current state is severe
+- `isDepressed()` - Determines if it is in a depressed state
+- `isHealthy()` - Determines if it is healthy
+- `isSick()` - Determines if it is unhealthy
+- `isSeverelyIll()` - Determines if it's a severe illness
