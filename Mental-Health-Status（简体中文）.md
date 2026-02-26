@@ -1,10 +1,8 @@
 # 语言：| [English](url) | > 简体中文 < |
 
-## MentalHealthStatus
-
 MentalHealthStatus用于解释玩家的精神健康状态
 
-### 各字段描述
+## 各字段描述
 
 - `HEALTHY`，健康的
 - `MILD_DEPRESSION`，轻度抑郁
@@ -13,13 +11,13 @@ MentalHealthStatus用于解释玩家的精神健康状态
 - `MANIC_PHASE`，躁狂相
 - `NONE`，无（在程序出现问题时返回）
 
-### 推荐的获取方式
+## 推荐的获取方式
 
 ``` java
 MentalHealthStatus mentalHealthStatus = MentalHealthStatus.from(player);
 ```
 
-### 实用方法
+## 实用方法
 
 - `getSeverity()`，获取严重程度
 - `isHealthierThan(MentalHealthStatus)`，判断另外一个状态是否比这个更健康
