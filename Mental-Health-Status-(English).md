@@ -20,8 +20,8 @@ MentalHealthStatus mentalHealthStatus = MentalHealthStatus.from(player);
 ## Utility Methods
 
 - `getSeverity()` - Gets the severity level
-- `isHealthierThan(MentalHealthStatus)` - Determines if this is healthier than another one
-- `isSickerThan(MentalHealthStatus)` - Determines if this is more severe than another one
+- `isHealthierThan(MentalHealthStatus)` - Determines if this one is healthier than another
+- `isSickerThan(MentalHealthStatus)` - Determines if this one is more severe than another
 - `isMania()` - Determines if the player is in manic phase
 - `isDepressed()` - Determines if it is in a depressed state
 - `isHealthy()` - Determines if it is healthy
