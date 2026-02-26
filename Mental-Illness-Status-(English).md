@@ -1,4 +1,4 @@
-# Language: | > English < | [简体中文](url) |
+# Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Illness-Status%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
 MentalIllnessStatus is used to interpret the player's illness status
 
@@ -25,9 +25,9 @@ MentalIllnessStatus mentalIllnessStatus = MentalIllnessStatus.from(mentalStatus.
 ## Utility Methods
 
 - `getSeverity()` - Gets the severity level
-- `isHealthierThan(MentalIllnessStatus)` - Determines if another illness is healthier than this one
-- `isSickerThan(MentalIllnessStatus)` - Determines if another illness is more severe than this one
-- `isBipolarDisorder()` - Determines if the player has bipolar disorder
-- `isHealthy()` - Determines if the player is healthy
-- `isPatient()` - Determines if the player is ill
-- `isSeverelyIll()` - Determines if the player's current illness is severe
+- `isHealthierThan(MentalIllnessStatus)` - Determines if this is healthier than another one
+- `isSickerThan(MentalIllnessStatus)` - Determines if this is more severe than another one
+- `isBipolarDisorder()` - Determines if it has bipolar disorder
+- `isHealthy()` - Determines if it is healthy
+- `isPatient()` - Determines if it is ill
+- `isSeverelyIll()` - Determines if it's a severe illness
