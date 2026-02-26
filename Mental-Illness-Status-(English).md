@@ -25,8 +25,8 @@ MentalIllnessStatus mentalIllnessStatus = MentalIllnessStatus.from(mentalStatus.
 ## Utility Methods
 
 - `getSeverity()` - Gets the severity level
-- `isHealthierThan(MentalIllnessStatus)` - Determines if this is healthier than another one
-- `isSickerThan(MentalIllnessStatus)` - Determines if this is more severe than another one
+- `isHealthierThan(MentalIllnessStatus)` - Determines if this one is healthier than another
+- `isSickerThan(MentalIllnessStatus)` - Determines if this one is more severe than another
 - `isBipolarDisorder()` - Determines if it has bipolar disorder
 - `isHealthy()` - Determines if it is healthy
 - `isPatient()` - Determines if it is ill
