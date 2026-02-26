@@ -267,7 +267,7 @@ Default: 10
 
 Description: The maximum stock of Mania Tablets
 
-## use_enhanced_diary_generator
+## enhanced_diary_generator
 
 Parent: diary_config
 
