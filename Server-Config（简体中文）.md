@@ -267,7 +267,7 @@
 
 描述：抗躁狂药片的最大库存量
 
-## use_enhanced_diary_generator
+## enhanced_diary_generator
 
 父级：diary_config
 
