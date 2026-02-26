@@ -1,4 +1,4 @@
-# 语言：| [English](url) | > 简体中文 < |
+# 语言：| [English](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Mental-Illness-Status-(English)) | > 简体中文 < |
 
 MentalIllnessStatus用于解释玩家的患病情况
 
@@ -25,9 +25,9 @@ MentalIllnessStatus mentalIllnessStatus = MentalIllnessStatus.from(mentalStatus.
 ## 实用方法
 
 - `getSeverity()`，获取严重程度
-- `isHealthierThan(MentalIllnessStatus)`，判断另外一个病患是否比这个更健康
-- `isSickerThan(MentalIllnessStatus)`，判断另外一个病患是否比这个更严重
-- `isBipolarDisorder()`，判断玩家是否患双相情感障碍
-- `isHealthy()`，判断玩家是否健康
-- `isPatient()`，判断玩家是否患病
-- `isSeverelyIll()`，判断玩家当前的病患是否严重
+- `isHealthierThan(MentalIllnessStatus)`，判断这个是否比另外一个更健康
+- `isSickerThan(MentalIllnessStatus)`，判断这个是否比另外一个更严重
+- `isBipolarDisorder()`，判断是否患双相情感障碍
+- `isHealthy()`，判断是否健康
+- `isPatient()`，判断是否患病
+- `isSeverelyIll()`，判断是否是重病
