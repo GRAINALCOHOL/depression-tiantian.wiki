@@ -406,3 +406,13 @@
 默认值：["genericKill"]
 
 描述：阻止某些伤害类型、实体或声音事件映射触发PTSD的黑名单
+
+使用方法：
+
+- 如果你想阻止某些伤害类型触发PTSD，就把你需要的伤害类型的id的“不带命名空间前缀，使用首字母小写驼峰命名法”版本添加进去，而且大概率只能使用原版的伤害类型
+  - 比如：minecraft:generic_kill 应该写成 genericKill
+- 如果你想阻止某些实体触发PTSD，就把它们完整的实体id添加进去
+  - 比如：minecraft:zombie，这里不需要改
+- 如果你想阻止某些声音事件映射触发PTSD，就把它们的映射目标添加进去
+  - 声音事件映射定义位于`游戏目录/config/depression/damagesource-sound-map.toml`
+- 与“player”相关的伤害类型和实体id是永远无法被阻止的
