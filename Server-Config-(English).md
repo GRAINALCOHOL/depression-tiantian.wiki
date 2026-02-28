@@ -406,3 +406,21 @@ Type: String Array
 Default: ["genericKill"]
 
 Description: A blacklist to prevent certain damage types, entities, or sound event mappings from triggering PTSD
+
+Usage Instructions:
+
+- **To block specific damage types from triggering PTSD:**  
+  add the damage type IDs in "camelCase without namespace prefix" format (Only vanilla damage types are likely supported)  
+  - Example: `minecraft:generic_kill` should be written as `genericKill`
+
+- **To block specific entities from triggering PTSD:**  
+  Add their full entity ID  
+  - Example: `minecraft:zombie` (no changes needed here)
+
+- **To block sound event mappings from triggering PTSD:**  
+  Add the mapping targets  
+  - Sound event mappings are defined in `{game directory}/config/depression/damagesource-sound-map.toml`
+
+- **Important:** Damage types and entity IDs related to "player" can never be blocked
+
+这个翻译保持了技术文档的准确性和清晰度，同时确保术语的一致性。你觉得这样的表达方式合适吗？
