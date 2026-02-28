@@ -422,5 +422,3 @@ Usage Instructions:
   - Sound event mappings are defined in `{game directory}/config/depression/damagesource-sound-map.toml`
 
 - **Important:** Damage types and entity IDs related to "player" can never be blocked
-
-这个翻译保持了技术文档的准确性和清晰度，同时确保术语的一致性。你觉得这样的表达方式合适吗？
