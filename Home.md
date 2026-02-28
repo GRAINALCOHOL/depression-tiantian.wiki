@@ -1,5 +1,7 @@
 # Language: | > English < | [简体中文](https://github.com/GRAINALCOHOL/depression-tiantian/wiki/Home%EF%BC%88%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%EF%BC%89) |
 
+Note: The following content was translated using AI.
+
 Welcome to Depression-Tiantian Wiki!
 
 This wiki documents almost everything about Depression-Tiantian (hereinafter referred to as "the Mod")!
